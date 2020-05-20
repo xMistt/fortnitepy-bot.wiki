@@ -127,6 +127,10 @@
 ``Usage: !nocontrail``<br>
 ``Example: !nocontrail``
 
+* !hatlessrecon- Sets the outfit of the client to Hatless Recon Expert.     
+``Usage: !hatlessrecon``<br>
+``Example: !hatlessrecon``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
