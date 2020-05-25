@@ -204,3 +204,11 @@
 * !invite - Invites the defined friend to the party. If friend is left blank, the message author will be used.<br>
 ``Usage: !invite <name[optional]>``<br>
 ``Example: !invite Terbau``
+
+* !promote/unhide - Promotes the defined user to party leader. If friend is left blank, the message author will be used.<br>
+``Usage: !promote <name[optional]>``<br>
+``Example: !promote Terbau``
+
+* !hide - Hides everyone in the party except for the bot.<br>
+``Usage: !hide``<br>
+``Example: !hide``
