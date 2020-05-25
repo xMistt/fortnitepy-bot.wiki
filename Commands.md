@@ -160,10 +160,6 @@
 ``Usage: !echo <message> ``<br>
 ``Example: !echo true lulw``
 
-* !status - Sends and sets the status.<br>
-``Usage: !status <text>``<br>
-``Example: !status Presence Unknown``
-
 * !leave - Leaves the current party.<br>
 ``Usage: !leave``<br>
 ``Example: !leave``
@@ -212,3 +208,12 @@
 * !hide - Hides everyone in the party except for the bot.<br>
 ``Usage: !hide``<br>
 ``Example: !hide``
+
+## Client Commands
+* !status - Sends and sets the status.<br>
+``Usage: !status <text>``<br>
+``Example: !status Presence Unknown``
+
+* !avatar - Sets the clients kairos/PartyHub avatar.<br>
+``Usage: !avatar <kairos_cid>``<br>
+``Example: !status stw_soldier_f``
