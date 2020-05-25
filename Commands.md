@@ -86,7 +86,7 @@ Contents:
 ``Usage: !stop``<br>
 ``Example: !stop``
 
-* !point - Sets pickaxe using PICKAXE_ID or display name & does 'Point it Out'. If no pickaxe is specified, only the emote will be played.<br>           
+* !point - Sets pickaxe using PICKAXE_ID or display name & does 'Point it Out'. If no pickaxe is specified, only the emote will be played.<br>
 ``Usage: !point <PICKAXE_ID>``<br>
 ``Example: !point Pickaxe_ID_029_Assassin``
 
@@ -114,7 +114,7 @@ Contents:
 ``Usage: !goldenpeely``
 ``Example: !goldenpeely``
 
-* !random - Randomly finds & equips a skin. Types currently include ``skin``, ``backpack`` & ``emote``. If type is left blank, a random skin will be equipped.<br>
+* !random - Randomly finds & equips a skin. Types currently include ``skin``, ``backpack``, ``emote`` & ``all``. If type is left blank, a random skin will be equipped.<br>
 ``Usage: !random emote``<br>
 ``Example: !random <type [optional]>``
 
@@ -158,11 +158,11 @@ Contents:
 ``Usage: !rareskins``<br>
 ``Example: !rareskins``
 
-* !new- Equips all new non encrypted skins.       
+* !new - Equips all new non encrypted skins.       
 ``Usage: !new``<br>
 ``Example: !new``
 
-* !shop- Equips all skins currently in the item shop.       
+* !shop - Equips all skins currently in the item shop.       
 ``Usage: !shop``<br>
 ``Example: !shop``
 
