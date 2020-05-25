@@ -236,6 +236,10 @@ Contents:
 ``Usage: !hide``<br>
 ``Example: !hide``
 
+* !justchattin - Sets the client to the "Just Chattin'" state.
+``Usage: !justchattin``<br>
+``Example: !justchattin``
+
 ## Client Commands
 * **!status - Sends and sets the status.**<br>
 ``Usage: !status <text>``<br>
