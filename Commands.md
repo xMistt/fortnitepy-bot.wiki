@@ -134,6 +134,10 @@ Contents:
 ``Usage: !hatlessrecon``<br>
 ``Example: !hatlessrecon``
 
+* !gift - Plays the "Never Gonna" emote.<br>
+``Usage: !gift <content>``<br>
+``Example: !gift is a joke command.``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
@@ -174,10 +178,6 @@ Contents:
 * Playlist_ - Sets the lobbies selected playlist.<br>
 ``Usage: <Playlist ID>``<br>
 ``Example: Playlist_Tank_Solo``
-
-* !gift - Plays the "Never Gonna" emote.<br>
-``Usage: !gift <content>``<br>
-``Example: !gift is a joke command.``
 
 * !matchmakingcode - Sets the parties custom matchmaking code.<br>
 ``Usage: !matchmakingcode <code>``<br>
