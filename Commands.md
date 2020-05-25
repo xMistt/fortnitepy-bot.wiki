@@ -47,13 +47,13 @@
 ``Usage: !checkeredrenegade``<br>
 ``Example: !checkeredrenegade``
 
-* CID_ - Sets the outfit of the client using CID.                           
-``Usage: <CID>``<br>
-``Example: CID_047_Athena_Commando_F_HolidayReindeer``
+* !cid - Sets the outfit of the client using CID.                           
+``Usage: !cid <CID>``<br>
+``Example: !cid CID_047_Athena_Commando_F_HolidayReindeer``
 
-* BID_ Sets the backpack of the client using BID.                           
-``Usage: <BID>``<br>
-``Example: BID_023_Pinkbear``
+* !bid - Sets the backpack of the client using BID.                           
+``Usage: !bid <BID>``<br>
+``Example: !bid BID_023_Pinkbear``
 
 * PICKAXE_ID_ - Sets the pickaxe of the client using PICKAXE_ID.            
 ``Usage: <PICKAXE_ID>``<br>
