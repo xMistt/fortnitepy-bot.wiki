@@ -1,3 +1,8 @@
+Contents:
+* [Cosmetic Commands](https://github.com/xMistt/fortnitepy-bot/wiki/Commands#cosmetic-commands)
+* [Party Commands](https://github.com/xMistt/fortnitepy-bot/wiki/Commands#party-commands)
+* [Client Commands](https://github.com/xMistt/fortnitepy-bot/wiki/Commands#client-commands)
+
 ## Cosmetic Commands
 * !skin - Sets the outfit of the client using the outfits name.<br>
 ``Usage: !skin <skin name>``<br>
