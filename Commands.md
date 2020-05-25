@@ -138,6 +138,14 @@ Contents:
 ``Usage: !gift <content>``<br>
 ``Example: !gift is a joke command.``
 
+* !ghost - Sets the outfit of the client using the outfits name with the ghost variant.<br>
+``Usage: !ghost <skin name>``<br>
+``Example: !ghost Midas``
+
+* !shadow - Sets the outfit of the client using the outfits name with the shadow variant.<br>
+``Usage: !shadow <skin name>``<br>
+``Example: !shadow Brutus``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
