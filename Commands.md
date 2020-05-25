@@ -130,7 +130,7 @@ Contents:
 ``Usage: !nocontrail``<br>
 ``Example: !nocontrail``
 
-* !hatlessrecon- Sets the outfit of the client to Hatless Recon Expert.     
+* !hatlessrecon - Sets the outfit of the client to Hatless Recon Expert.     
 ``Usage: !hatlessrecon``<br>
 ``Example: !hatlessrecon``
 
