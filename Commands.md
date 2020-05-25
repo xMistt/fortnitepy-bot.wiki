@@ -163,11 +163,11 @@ Contents:
 ``Usage: !echo <message> ``<br>
 ``Example: !echo true lulw``
 
-* !leave - Leaves the current party.<br>
+*** !leave - Leaves the current party.<br>**
 ``Usage: !leave``<br>
 ``Example: !leave``
 
-* !kick - Kicks the inputted user.<br>
+*** !kick - Kicks the inputted user.<br>**
 ``Usage: !kick <username>``<br>
 ``Example: !kick Cxnyaa``
 
@@ -200,11 +200,11 @@ Contents:
 ``Usage: !playlist <playlist name>``<br>
 ``Example: !playlist Food Fight``
 
-* !invite - Invites the defined friend to the party. If friend is left blank, the message author will be used.<br>
+*** !invite - Invites the defined friend to the party. If friend is left blank, the message author will be used.<br>**
 ``Usage: !invite <name[optional]>``<br>
 ``Example: !invite Terbau``
 
-* !promote/unhide - Promotes the defined user to party leader. If friend is left blank, the message author will be used.<br>
+*** !promote/unhide - Promotes the defined user to party leader. If friend is left blank, the message author will be used.<br>**
 ``Usage: !promote <name[optional]>``<br>
 ``Example: !promote Terbau``
 
@@ -213,10 +213,10 @@ Contents:
 ``Example: !hide``
 
 ## Client Commands
-* !status - Sends and sets the status.<br>
+*** !status - Sends and sets the status.<br>**
 ``Usage: !status <text>``<br>
 ``Example: !status Presence Unknown``
 
-* !avatar - Sets the clients kairos/PartyHub avatar.<br>
+*** !avatar - Sets the clients kairos/PartyHub avatar.<br>**
 ``Usage: !avatar <kairos_cid>``<br>
 ``Example: !status stw_soldier_f``
