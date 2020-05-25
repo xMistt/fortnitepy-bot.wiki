@@ -3,6 +3,8 @@ Contents:
 * [Party Commands](https://github.com/xMistt/fortnitepy-bot/wiki/Commands#party-commands)
 * [Client Commands](https://github.com/xMistt/fortnitepy-bot/wiki/Commands#client-commands)
 
+**NOTE:** Commands in bold are exclusive to whispers (DMs) and will not work if called from party chat.
+
 ## Cosmetic Commands
 * !skin - Sets the outfit of the client using the outfits name.<br>
 ``Usage: !skin <skin name>``<br>
