@@ -191,6 +191,10 @@ Contents:
 ``Usage: !matchmakingcode <code>``<br>
 ``Example: !matchmakingcode solo123``
 
+* !set - Equips all cosmetics from a set.       
+``Usage: !set <set name>``<br>
+``Example: !set Fort Knights``
+
 * !match - Sets the client to the "In Match" state. If the first argument is 'progressive', the players remaining will gradually drop to mimic a real game.<br>
 ``Usage: !match <players_remaining[optional] elapsed_time[optional]>``<br>
 ``Usage: !match progressive``<br>
@@ -228,3 +232,7 @@ Contents:
 * **!avatar - Sets the clients kairos/PartyHub avatar.**<br>
 ``Usage: !avatar <kairos_cid>``<br>
 ``Example: !status stw_soldier_f``
+
+* **!clean/clear - Clears command prompt/terminal.**<br>
+``Usage: !clean``<br>
+``Example: !clean``
