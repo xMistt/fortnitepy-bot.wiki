@@ -150,6 +150,10 @@ Contents:
 ``Usage: !set <set name>``<br>
 ``Example: !set Fort Knights``
 
+* !style - Creates the variants list by the variants you set from skin name. **If you want to include spaces in the skin name, you need to enclose it in ``"``'s.**<br>
+``Usage: !style <skin name> <style type> <integer>``<br>
+``Example: !style "Skull Trooper" clothing_color 1``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
