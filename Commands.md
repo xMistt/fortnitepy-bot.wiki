@@ -154,6 +154,14 @@ Contents:
 ``Usage: !style <skin name> <style type> <integer>``<br>
 ``Example: !style "Skull Trooper" clothing_color 1``
 
+* !rareskins - Equips all very rare skins.       
+``Usage: !rareskins``<br>
+``Example: !rareskins``
+
+* !new- Equips all new non encrypted skins.       
+``Usage: !new``<br>
+``Example: !new``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
