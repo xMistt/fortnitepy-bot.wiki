@@ -146,6 +146,10 @@ Contents:
 ``Usage: !shadow <skin name>``<br>
 ``Example: !shadow Brutus``
 
+* !set - Equips all cosmetics from a set.       
+``Usage: !set <set name>``<br>
+``Example: !set Fort Knights``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
@@ -190,10 +194,6 @@ Contents:
 * !matchmakingcode - Sets the parties custom matchmaking code.<br>
 ``Usage: !matchmakingcode <code>``<br>
 ``Example: !matchmakingcode solo123``
-
-* !set - Equips all cosmetics from a set.       
-``Usage: !set <set name>``<br>
-``Example: !set Fort Knights``
 
 * !match - Sets the client to the "In Match" state. If the first argument is 'progressive', the players remaining will gradually drop to mimic a real game.<br>
 ``Usage: !match <players_remaining[optional] elapsed_time[optional]>``<br>
