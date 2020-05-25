@@ -60,35 +60,31 @@ Contents:
 ``Usage: !bid <BID>``<br>
 ``Example: !bid BID_023_Pinkbear``
 
-* PICKAXE_ID_ - Sets the pickaxe of the client using PICKAXE_ID.            
-``Usage: <PICKAXE_ID>``<br>
-``Example: Pickaxe_ID_073_Balloon``
+* !pickaxe_id/!legacypickaxe - Sets the pickaxe of the client using PICKAXE_ID.            
+``Usage: !pickaxe_id <PICKAXE_ID>``<br>
+``Example: !pickaxe_id Pickaxe_ID_073_Balloon``
 
-* EID_ - Sets the emote of the client using EID.                            
-``Usage: <EID>``<br>
-``Example: EID_Floss``
+* !eid - Sets the emote of the client using EID.                            
+``Usage: !eid <EID>``<br>
+``Example: !eid EID_Floss``
 
-* PetCarrier_ - Sets the pet of the client using PetCarrier_.                            
-``Usage: <PetCarrier_>``<br>
-``Example: PetCarrier_002_Chameleon``
+* !pet_carrier- Sets the pet of the client using PetCarrier_.                            
+``Usage: !pet_carrier <PetCarrier_>``<br>
+``Example: !pet_carrier PetCarrier_002_Chameleon``
 
-* Emoji_ - Sets the emoji of the client using Emoji_.<br>
-``Usage: <Emoji_>``<br>
-``Example: Emoji_PeaceSign``
+* !emoji_id - Sets the emoji of the client using Emoji_.<br>
+``Usage: !emoji_id <Emoji_>``<br>
+``Example: !emoji_id Emoji_PeaceSign``
 
-* Trails_ - Sets the contrail of the client using Trails_.<br>
-``Usage: <Trails_>``<br>
-``Example: Trails_ID_075_Celestial``
+* !trails - Sets the contrail of the client using Trails_.<br>
+``Usage: !trails <Trails_>``<br>
+``Example: !trails Trails_ID_075_Celestial``
 
 * !stop - Clears/stops the emote currently playing.                         
 ``Usage: !stop``<br>
 ``Example: !stop``
 
-* !legacypickaxe - Sets the pickaxe of the client using Pickaxe_            
-``Usage: !legacypickaxe <pickaxe>``<br>
-``Example: !legacypickaxe HalloweenScythe``
-
-* !point - Sets pickaxe using PICKAXE_ID or display name & does 'Point it Out'              
+* !point - Sets pickaxe using PICKAXE_ID or display name & does 'Point it Out'. If no pickaxe is specified, only the emote will be played.<br>           
 ``Usage: !point <PICKAXE_ID>``<br>
 ``Example: !point Pickaxe_ID_029_Assassin``
 
