@@ -162,6 +162,10 @@ Contents:
 ``Usage: !new``<br>
 ``Example: !new``
 
+* !shop- Equips all skins currently in the item shop.       
+``Usage: !shop``<br>
+``Example: !shop``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
