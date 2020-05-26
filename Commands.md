@@ -166,6 +166,10 @@ Contents:
 ``Usage: !shop``<br>
 ``Example: !shop``
 
+* !olddefault - Equips a random old default skin.       
+``Usage: !olddefault ``<br>
+``Example: !olddefault ``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
