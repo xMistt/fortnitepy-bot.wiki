@@ -1,9 +1,13 @@
-## Exchange Code
-As of 27th January, when you start your bot, it may ask you for an exchange code. Here is an FAQ provided by Terbau.
+**How to get an exchange code (Working after May 30).**
 
-**What is an exchange code?**
-> An exchange code is a one time usable code that can be used to log into your account. The code expires after 5 minutes. Never share this code with anyone!
+> 1. Go to https://epicgames.com/
+> 2. Click on the site information button (https://prnt.sc/sr2pze) and then click "Site Settings".
+> 3. Block JavaScript.
+> 4. Log into the account you want an exchange code for in the **Epic Games Launcher**.
+> 5. When logged in click your name in the bottom left corner and click "Manage Account".
+> 6. A new tab will be opened and the site should display "You need to enable JavaScript to run this app."
+> 7. Copy the exchange code from the url parameters.
 
-**How can I get an exchange code for my account?**
-> You can get an exchange code by clicking the link below, logging in and then copying the visible code. You can generate a new exchange code by refreshing the page if needed.<br>
-> https://www.epicgames.com/id/logout?lang=en-US&redirectUrl=https%3A//www.epicgames.com/id/login%3FredirectUrl%3Dhttps%253A%252F%252Fwww.epicgames.com%252Fid%252Fapi%252Fexchange&lang=en-US
+Note: When done you should go back to the Epic Games site and enable JavaScript again.
+
+*Credit to Terbau.*
