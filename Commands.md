@@ -170,6 +170,10 @@ Contents:
 ``Usage: !olddefault ``<br>
 ``Example: !olddefault ``
 
+* !season - Equips the max Battle Pass skin of that season.       
+``Usage: !season <br_season>``<br>
+``Example: !season 4``
+
 ## Party Commands
 * !help - Displays a link to this webpage.                                  
 ``Usage: !help``<br>
