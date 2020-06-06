@@ -242,8 +242,8 @@ Contents:
 ``Usage: !promote <name[optional]>``<br>
 ``Example: !promote Terbau``
 
-* !hide - Hides everyone in the party except for the bot.<br>
-``Usage: !hide``<br>
+* !hide - Hides everyone in the party except for the bot but if a player is specified, that specific player will be hidden.<br>
+``Usage: !hide <name[optional]``<br>
 ``Example: !hide``
 
 * !justchattin - Sets the client to the "Just Chattin'" state.
