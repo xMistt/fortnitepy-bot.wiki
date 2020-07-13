@@ -4,9 +4,25 @@ Contents:
 * [Client Commands](https://github.com/xMistt/fortnitepy-bot/wiki/Commands#client-commands)
 
 ## Cosmetic Commands
+* !vtid - Creates the variants list by the variants you set using VTID.<br>
+``Usage: !vtid <variant_token>``<br>
+``Example: !vtid VTID_052_Skull_Trooper_RedFlames``
+
+* !nopet - Clears the currently set pet.<br>
+``Usage: !nopet``<br>
+``Example: !nopet``
+
+* !cid - Sets the outfit of the client using CID.<br>
+``Usage: !cid <character_id>``<br>
+``Example: !cid CID_047_Athena_Commando_F_HolidayReindeer``
+
 * !shop - Equips all skins currently in the item shop.<br>
 ``Usage: !shop``<br>
 ``Example: !shop``
+
+* !nobackpack - Clears the currently set backpack.<br>
+``Usage: !nobackpack``<br>
+``Example: !nobackpack``
 
 * !random - Randomly finds & equips a skin. Types currently include skin, backpack, emote & all. If type is left blank, a random skin will be equipped.<br>
 ``Usage: !random <cosmetic_type>``<br>
@@ -28,6 +44,10 @@ Contents:
 ``Usage: !pinkghoul``<br>
 ``Example: !pinkghoul``
 
+* !olddefault - Equips a random old default skin.<br>
+``Usage: !olddefault``<br>
+``Example: !olddefault``
+
 * !style - Creates the variants list by the variants you set from skin name. If you want to include spaces in the skin name, you need to enclose it in "'s.<br>
 ``Usage: !style <cosmetic_name> <variant_type> <variant_int>``<br>
 ``Example: !style "Skull Trooper" clothing_color 1``
@@ -39,6 +59,10 @@ Contents:
 * !purpleskull - Sets the outfit of the client to Purple Skull Trooper.<br>
 ``Usage: !purpleskull``<br>
 ``Example: !purpleskull``
+
+* !hatlessrecon - Sets the outfit of the client to Hatless Recon Expert.<br>
+``Usage: !hatlessrecon``<br>
+``Example: !hatlessrecon``
 
 * !set - Equips all cosmetics from a set.<br>
 ``Usage: !set <content>``<br>
@@ -132,6 +156,10 @@ Contents:
 ``Usage: !goldenmeowscles``<br>
 ``Example: !goldenmeowscles``
 
+* !nocontrail - Clears the currently set contrail.<br>
+``Usage: !nocontrail``<br>
+``Example: !nocontrail``
+
 * !bid - Sets the backpack of the client using BID.<br>
 ``Usage: !bid <backpack_id>``<br>
 ``Example: !bid BID_023_Pinkbear``
@@ -180,39 +208,15 @@ Contents:
 ``Usage: !variants <cosmetic_id> <variant_type> <variant_int>``<br>
 ``Example: !variants CID_030_Athena_Commando_M_Halloween clothing_color 1``
 
-* !season - Sets the outfit of the client to Hatless Recon Expert.<br>
+* !season - Sets the outfit of the to the max tier skin in the defined season.<br>
 ``Usage: !season <br_season>``<br>
 ``Example: !season 2``
 
-* !nobackpack - Clears the currently set backpack.<br>
-``Usage: !nobackpack``<br>
-``Example: !nobackpack``
-
-* !nocontrail - Clears the currently set contrail.<br>
-``Usage: !nocontrail``<br>
-``Example: !nocontrail``
-
-* !vtid - Creates the variants list by the variants you set using VTID.<br>
-``Usage: !vtid <variant_token>``<br>
-``Example: !vtid VTID_052_Skull_Trooper_RedFlames``
-
-* !hatlessrecon - Sets the outfit of the client to Hatless Recon Expert.<br>
-``Usage: !hatlessrecon``<br>
-``Example: !hatlessrecon``
-
-* !nopet - Clears the currently set pet.<br>
-``Usage: !nopet``<br>
-``Example: !nopet``
-
-* !cid - Sets the outfit of the client using CID.<br>
-``Usage: !cid <character_id>``<br>
-``Example: !cid CID_047_Athena_Commando_F_HolidayReindeer``
-
-* !olddefault - Equips a random old default skin.<br>
-``Usage: !olddefault``<br>
-``Example: !olddefault``
-
 ## Party Commands
+* !echo - Sends message to party chat with the given content.<br>
+``Usage: !echo <content>``<br>
+``Example: !echo i cant fix the fucking public lobby bots``
+
 * !level - Sets the level of the client.<br>
 ``Usage: !level <banner_level>``<br>
 ``Example: !level 999``
@@ -261,7 +265,7 @@ Contents:
 ``Usage: !privacy <privacy_type>``<br>
 ``Example: !privacy private``
 
-* !friend -  Joins the party of the defined friend. If friend is left blank, the message author will be used.<br>
+* !friend - Sends the defined user a friend request.<br>
 ``Usage: !friend <epic_username>``<br>
 ``Example: !friend Ninja``
 
@@ -293,11 +297,11 @@ Contents:
 ``Usage: !leave``<br>
 ``Example: !leave``
 
-* !echo - Sends message to party chat with the given content.<br>
-``Usage: !echo <content>``<br>
-``Example: !echo i cant fix the fucking public lobby bots``
-
 ## Client Commands
+* !status - Sends and sets the status.<br>
+``Usage: !status <content>``<br>
+``Example: !status Presence Unknown``
+
 * !clean - Clears command prompt/terminal.<br>
 ``Usage: !clean``<br>
 ``Example: !clean``
@@ -305,7 +309,3 @@ Contents:
 * !avatar - Sets the clients kairos/PartyHub avatar.<br>
 ``Usage: !avatar <kairos_cid>``<br>
 ``Example: !avatar stw_soldier_f``
-
-* !status - Sends and sets the status.<br>
-``Usage: !status <content>``<br>
-``Example: !status Presence Unknown``
