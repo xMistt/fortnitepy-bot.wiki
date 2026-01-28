@@ -12,10 +12,6 @@ Contents:
 ``Usage: !bid <backpack_id>``<br>
 ``Example: !bid BID_023_Pinkbear``
 
-* !checkeredrenegade - Sets the outfit of the client to Checkered Renegade.<br>
-``Usage: !checkeredrenegade``<br>
-``Example: !checkeredrenegade``
-
 * !cid - Sets the outfit of the client using CID.<br>
 ``Usage: !cid <character_id>``<br>
 ``Example: !cid CID_047_Athena_Commando_F_HolidayReindeer``
@@ -28,13 +24,17 @@ Contents:
 ``Usage: !copy <epic_username>``<br>
 ``Example: !copy Terbau``
 
+* !dabstand - Plays the Dab Stand emote, primarily used to show of your back bling.<br>
+``Usage: !dabstand``<br>
+``Example: !dabstand``
+
 * !eid - Sets the emote of the client using EID.<br>
 ``Usage: !eid <emote_id>``<br>
 ``Example: !eid EID_Floss``
 
 * !emoji - Sets the emoji of the client using the emojis name.<br>
 ``Usage: !emoji <content>``<br>
-``Example: !emoji Snowball``
+``Example: !emoji On Fire``
 
 * !emoji_id - Sets the emoji of the client using Emoji_.<br>
 ``Usage: !emoji_id <emoji_>``<br>
@@ -124,6 +124,14 @@ Contents:
 ``Usage: !nopet``<br>
 ``Example: !nopet``
 
+* !ogaerial - Sets the outfit of the client to OG Aerial Assault Trooper.<br>
+``Usage: !ogaerial``<br>
+``Example: !ogaerial``
+
+* !ogrene - Sets the outfit of the client to OG Renegade Raider.<br>
+``Usage: !ogrene``<br>
+``Example: !ogrene``
+
 * !olddefault - Equips a random old default skin.<br>
 ``Usage: !olddefault``<br>
 ``Example: !olddefault``
@@ -197,8 +205,8 @@ Contents:
 ``Example: !stop``
 
 * !style - Creates the variants list by the variants you set from skin name.<br>
-``Usage: !style <cosmetic_name> <variant_type> <variant_int>``<br>
-``Example: !style "Skull Trooper" clothing_color 1``
+``Usage: !style "<cosmetic_name>" <variant_choice1> <variant_choice2>...``<br>
+``Example: !style "Skull Trooper" 1 1``
 
 * !tbd - Equips a To-Be-Determined outfit.<br>
 ``Usage: None``<br>
@@ -209,8 +217,8 @@ Contents:
 ``Example: !trails Trails_ID_075_Celestial``
 
 * !variants - Creates the variants list by the variants you set.<br>
-``Usage: !variants <cosmetic_id> <variant_type> <variant_int>``<br>
-``Example: !variants CID_030_Athena_Commando_M_Halloween clothing_color 1``
+``Usage: !variants <cosmetic_id> <variant_choice1> <variant_choice2>...``<br>
+``Example: !variants CID_030_Athena_Commando_M_Halloween 1 1``
 
 ## Party Commands
 * !banner - Sets the banner of the self.bot.<br>
@@ -254,8 +262,8 @@ Contents:
 ``Example: !lobby``
 
 * !match - Sets the client to the "In Match" state.<br>
-``Usage: !match <players> <match_time>``<br>
-``Example: !match 69 420``
+``Usage: !match``<br>
+``Example: !match``
 
 * !matchmakingcode - Sets the parties custom matchmaking code.<br>
 ``Usage: !matchmakingcode <custom_matchmaking_key>``<br>
